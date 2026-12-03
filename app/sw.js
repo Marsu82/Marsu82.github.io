@@ -1,5 +1,5 @@
 /* Flugbahn Service Worker: legt alle App-Dateien beim Installieren ab und liefert sie offline aus. */
-const CACHE = "flugbahn-6c5cb13a3a";
+const CACHE = "flugbahn-5e6628e35f";
 const VOICES = "flugbahn-voices-a81f12b0";   // Sprachaufnahmen: bleiben über Updates erhalten, werden bei Bedarf geladen
 const ASSETS = [
   "./",

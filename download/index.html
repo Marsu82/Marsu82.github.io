@@ -14,6 +14,7 @@
   .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
   h1{font-size:1.6rem;margin:.2em 0 .4em}
   .btn{display:inline-block;background:var(--accent);color:var(--on);padding:14px 22px;border-radius:6px;font-weight:700;text-decoration:none;font-size:1.1rem}
+  .lang .on{font-weight:800;text-decoration:underline;text-underline-offset:3px}
   .lang{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 12px;font:600 14px system-ui,sans-serif;cursor:pointer}
   .card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;margin:20px 0}
   img{max-width:260px;width:100%;height:auto;background:#fff;border-radius:6px}
@@ -23,7 +24,7 @@
 </head>
 <body>
 <main>
-  <div class="top"><a href="../">← Flugbahn</a><button class="lang" id="lang" type="button">EN</button></div>
+  <div class="top"><a href="../">← Flugbahn</a><button class="lang" id="lang" type="button"><span class="on">DE</span> | EN</button></div>
   <h1><span class="de">Flugbahn für Android (Testversion)</span><span class="en">Flugbahn for Android (test version)</span></h1>
   <p class="de">Die App öffnet die Webversion als eigene App ohne Browserleiste. Inhalte aktualisieren sich automatisch über die Webseite.</p>
   <p class="en">The app opens the web version as a standalone app without a browser bar. Content updates itself automatically from the website.</p>
@@ -56,7 +57,7 @@
   var h = document.documentElement, b = document.getElementById("lang"), l;
   try { l = localStorage.getItem("flugbahn.site_lang"); } catch (e) {}
   if (!l) l = /^de\b/i.test(navigator.language || "de") ? "de" : "en";
-  function set(x) { l = x; h.dataset.l = x; h.lang = x; b.textContent = x === "de" ? "EN" : "DE"; document.title = x === "de" ? "Flugbahn für Android" : "Flugbahn for Android"; try { localStorage.setItem("flugbahn.site_lang", x); } catch (e) {} }
+  function set(x) { l = x; h.dataset.l = x; h.lang = x; b.innerHTML = x === "de" ? '<span class="on">DE</span> | EN' : 'DE | <span class="on">EN</span>'; b.setAttribute("aria-label", x === "de" ? "Sprache: Deutsch – auf Englisch umschalten" : "Language: English – switch to German"); document.title = x === "de" ? "Flugbahn für Android" : "Flugbahn for Android"; try { localStorage.setItem("flugbahn.site_lang", x); } catch (e) {} }
   set(l);
   b.addEventListener("click", function () { set(l === "de" ? "en" : "de"); });
 })();

@@ -34,6 +34,7 @@
   nav.links{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
   nav.links a{color:var(--on-head);text-decoration:none;font-size:15px}
   nav.links a:hover{color:var(--acc)}
+  .lang .on{font-weight:800;text-decoration:underline;text-underline-offset:3px}
   .lang{background:none;border:1px solid var(--acc);color:var(--acc);font:600 13px "Barlow Semi Condensed",sans-serif;letter-spacing:.1em;padding:4px 9px;cursor:pointer}
   @media (max-width:700px){nav.links a.opt{display:none}}
   .hero{background:var(--head);color:var(--on-head);padding:42px 0 54px}
@@ -87,8 +88,9 @@
     <a class="opt" href="#geraete"><span class="de">Messgeräte</span><span class="en">Devices</span></a>
     <a class="opt" href="#daten"><span class="de">Datenfluss</span><span class="en">Data flow</span></a>
     <a class="opt" href="#bauen"><span class="de">Selbst bauen</span><span class="en">Build</span></a>
+    <a class="opt" href="#shop"><span class="de">Shop</span><span class="en">Shop</span></a>
     <a href="app/"><span class="de">App öffnen</span><span class="en">Open app</span></a>
-    <button class="lang" type="button" id="lang">EN</button>
+    <button class="lang" type="button" id="lang"><span class="on">DE</span> | EN</button>
   </nav>
 </div></header>
 
@@ -96,8 +98,8 @@
 <div class="hero"><div class="wrap">
   <div>
     <h1 class="cond"><span class="de">Treffen statt raten.</span><span class="en">Hit, don't guess.</span></h1>
-    <p class="de">Flugbahn rechnet deine Feuerleitlösung in Sekunden, auch ohne Netz am Stand oder im Revier. Mit eigenen Funk-Windmessern siehst du den Wind entlang der ganzen Bahn bis 1300 m.</p>
-    <p class="en">Flugbahn gives you a firing solution in seconds, even without signal at the range or in the field. With your own radio wind meters you see the wind along the whole bullet path up to 1300 m.</p>
+    <p class="de">Flugbahn berechnet deine Feuerleitlösung in Sekunden – abgestimmt auf deine Waffe, dein Zielfernrohr und deine Munition, auch ohne Netz am Stand oder im Revier. Auf Wunsch messen Funksensoren Wind und Wetter entlang deiner Schussbahn bis 1300 m, damit die echten Bedingungen in die Lösung eingehen.</p>
+    <p class="en">Flugbahn calculates your firing solution in seconds – matched to your rifle, your scope and your ammunition, even without signal at the range or in the field. Optional radio sensors measure wind and weather along your bullet path up to 1300 m, so real conditions go into the solution.</p>
     <div class="btns">
       <a class="btn pri" href="#" aria-disabled="true" title="Bald verfügbar"><span class="de">Google Play – bald</span><span class="en">Google Play – soon</span></a>
       <a class="btn sec" href="app/"><span class="de">Im Browser testen</span><span class="en">Try in browser</span></a>
@@ -139,7 +141,7 @@
         <li><b>Profil anlegen:</b> oben auf <b>„+ NEU“</b> tippen, Namen eintragen.</li>
         <li><b>Munition und Zielfernrohr:</b> im Reiter <b>PROFIL</b> unter „Fabrikmunition“ deine Ladung suchen, unter „Zielfernrohr“ dein Glas. Die Leiste oben springt zu jedem Abschnitt.</li>
         <li><b>Schießen:</b> im Reiter <b>SCHUSS</b> Entfernung und Wind eintragen. Die Feuerleitlösung zeigt Klicks und Drehrichtung.</li>
-        <li><b>Etwas nicht gefunden?</b> Auf <b>„SUCHE“</b> tippen und z. B. „Scheibe“, „Fühler“ oder „Flinte“ eingeben, die App springt direkt dorthin.</li>
+        <li><b>Etwas nicht gefunden?</b> Auf <b>„SUCHE“</b> tippen und z. B. „Scheibe“, „Sensor“ oder „Flinte“ eingeben, die App springt direkt dorthin.</li>
       </ol>
       <ol class="en" style="padding-left:20px;margin:0">
         <li><b>Open the app:</b> open <a href="app/">marsu82.github.io/app</a> in your phone browser (Chrome). Choose <b>“Add to home screen”</b> in the browser menu; it then runs like an app, even offline.</li>
@@ -163,9 +165,9 @@
       <ul class="de"><li>Reichweite bis 1300 m mit Paketverlust-Anzeige</li><li>Akku und Solar, Stativ oder Sandsack</li><li>Treffermelder für Stahlziele</li></ul>
       <ul class="en"><li>Range up to 1300 m with packet-loss display</li><li>Battery and solar, tripod or sandbag</li><li>Hit detector for steel targets</li></ul></div></div>
 
-  <div class="dev"><img src="bilder/flinte.webp" width="900" height="633" loading="lazy" alt="Schrotpatronen-Halter, Choke-Etui, Gürtel-Clip und Funkfühler">
-    <div class="txt"><h3><span class="de">Funkfühler und Flinten-Zubehör</span><span class="en">Wireless sensor and shotgun accessories</span></h3>
-      <p class="de">Der <b>Funkfühler</b> hängt an der Patronenbox und meldet die Munitionstemperatur alle 5 s per Bluetooth ans Handy, mit eigenem Akku und USB-C. Dazu zum Drucken: Schrotpatronen-Halter für 25 Patronen, Gürtel-Clip und Choke-Etui mit Beschriftung.</p>
+  <div class="dev"><img src="bilder/flinte.webp" width="900" height="633" loading="lazy" alt="Schrotpatronen-Halter, Choke-Etui, Gürtel-Clip und Funksensor">
+    <div class="txt"><h3><span class="de">Funksensor und Flinten-Zubehör</span><span class="en">Wireless sensor and shotgun accessories</span></h3>
+      <p class="de">Der <b>Funksensor</b> hängt an der Patronenbox und meldet die Munitionstemperatur alle 5 s per Bluetooth ans Handy, mit eigenem Akku und USB-C. Dazu zum Drucken: Schrotpatronen-Halter für 25 Patronen, Gürtel-Clip und Choke-Etui mit Beschriftung.</p>
       <p class="en">The <b>wireless sensor</b> hangs on the ammo box and sends the ammo temperature to the phone by Bluetooth every 5 s, with its own battery and USB-C. Also to print: a 25-round shotshell holder, a belt clip and a labelled choke case.</p></div></div>
 
   <div class="dev rev"><img src="bilder/handgeraet.webp" width="434" height="1284" loading="lazy" alt="Handgerät">
@@ -188,7 +190,7 @@
   <p class="lead de">Alles läuft direkt zwischen deinen Geräten. Kein Internet, keine Cloud, kein Konto.</p>
   <p class="lead en">Everything runs directly between your devices. No internet, no cloud, no account.</p>
   <figure style="margin:0 0 18px;background:var(--surface);border:1px solid var(--line);padding:12px">
-    <svg viewBox="0 0 900 330" width="100%" role="img" aria-label="Datenfluss: Funkstationen per LoRa zur Brücke, Brücke, Handgerät und Funkfühler per Bluetooth zum Handy" style="display:block;font-family:'IBM Plex Sans',sans-serif">
+    <svg viewBox="0 0 900 330" width="100%" role="img" aria-label="Datenfluss: Funkstationen per LoRa zur Brücke, Brücke, Handgerät und Funksensor per Bluetooth zum Handy" style="display:block;font-family:'IBM Plex Sans',sans-serif">
       <defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
       <g style="color:var(--accent)" fill="none" stroke="currentColor" stroke-width="2.5">
         <path d="M168 60 C 300 60, 330 120, 440 140" stroke-dasharray="8 6" marker-end="url(#pf)"/>
@@ -204,7 +206,7 @@
         <rect x="18" y="178" width="150" height="44" fill="var(--bg)" stroke="var(--line)"/><text class="de" x="93" y="198" text-anchor="middle">Fahne / Treffer-</text><text class="de" x="93" y="215" text-anchor="middle">melder am Ziel</text><text class="en" x="93" y="198" text-anchor="middle">Flag / hit</text><text class="en" x="93" y="215" text-anchor="middle">detector at target</text>
         <rect x="440" y="120" width="120" height="60" fill="var(--bg)" stroke="var(--accent)" stroke-width="2"/><text class="de" x="500" y="146" text-anchor="middle" font-weight="700">Funkbrücke</text><text class="de" x="500" y="166" text-anchor="middle" font-size="13">am Schützen</text><text class="en" x="500" y="146" text-anchor="middle" font-weight="700">Radio bridge</text><text class="en" x="500" y="166" text-anchor="middle" font-size="13">at the shooter</text>
         <rect x="440" y="222" width="120" height="46" fill="var(--bg)" stroke="var(--line)"/><text class="de" x="500" y="250" text-anchor="middle">Handgerät</text><text class="en" x="500" y="250" text-anchor="middle">Handheld</text>
-        <rect x="18" y="262" width="150" height="46" fill="var(--bg)" stroke="var(--line)"/><text class="de" x="93" y="282" text-anchor="middle">Funkfühler in</text><text class="de" x="93" y="299" text-anchor="middle">der Patronenbox</text><text class="en" x="93" y="282" text-anchor="middle">Wireless sensor</text><text class="en" x="93" y="299" text-anchor="middle">in the ammo box</text>
+        <rect x="18" y="262" width="150" height="46" fill="var(--bg)" stroke="var(--line)"/><text class="de" x="93" y="282" text-anchor="middle">Funksensor in</text><text class="de" x="93" y="299" text-anchor="middle">der Patronenbox</text><text class="en" x="93" y="282" text-anchor="middle">Wireless sensor</text><text class="en" x="93" y="299" text-anchor="middle">in the ammo box</text>
         <rect x="705" y="100" width="90" height="150" rx="14" fill="var(--head)" stroke="var(--acc)" stroke-width="2"/><text class="de" x="750" y="170" text-anchor="middle" fill="#E7E4D2" font-weight="700">Handy</text><text class="en" x="750" y="170" text-anchor="middle" fill="#E7E4D2" font-weight="700">Phone</text><text x="750" y="190" text-anchor="middle" fill="#C9B57E" font-size="13">Flugbahn</text>
       </g>
       <g font-size="13" fill="var(--muted)">
@@ -217,10 +219,10 @@
   </figure>
   <div class="grid">
     <div class="card"><h3><span class="de">1 · Bluetooth zum Handy</span><span class="en">1 · Bluetooth to the phone</span></h3>
-      <p class="de">Handgerät, Funkbrücke und Funkfühler sprechen <b>Bluetooth Low Energy</b> direkt mit dem Handy, Reichweite etwa 10–30 m. In der App tippst du auf „Messgerät verbinden“, Android zeigt die gefundenen Flugbahn-Geräte, du wählst eins aus. Koppeln in den Android-Einstellungen ist nicht nötig.</p>
+      <p class="de">Handgerät, Funkbrücke und Funksensor sprechen <b>Bluetooth Low Energy</b> direkt mit dem Handy, Reichweite etwa 10–30 m. In der App tippst du auf „Messgerät verbinden“, Android zeigt die gefundenen Flugbahn-Geräte, du wählst eins aus. Koppeln in den Android-Einstellungen ist nicht nötig.</p>
       <p class="en">The handheld, radio bridge and wireless sensor talk <b>Bluetooth Low Energy</b> directly to the phone, range about 10–30 m. In the app tap “Connect device”, Android lists the Flugbahn devices it finds, pick one. No pairing in the Android settings needed.</p></div>
     <div class="card"><h3><span class="de">2 · Was übertragen wird</span><span class="en">2 · What is sent</span></h3>
-      <p class="de">Jedes Gerät schickt seine Messwerte als kurze Textzeile, das Handgerät jede Sekunde, der Funkfühler alle 5 s, zum Beispiel <code>{"t":14.2,"p":987.4,"wa":3.1,"at":21.4}</code> (Luft, Druck, Wind, Munition). Die App zeigt sie an und übernimmt sie in die Rechnung, je nachdem, welche Haken du gesetzt hast. Neu gerechnet wird höchstens alle 2 s.</p>
+      <p class="de">Jedes Gerät schickt seine Messwerte als kurze Textzeile, das Handgerät jede Sekunde, der Funksensor alle 5 s, zum Beispiel <code>{"t":14.2,"p":987.4,"wa":3.1,"at":21.4}</code> (Luft, Druck, Wind, Munition). Die App zeigt sie an und übernimmt sie in die Rechnung, je nachdem, welche Haken du gesetzt hast. Neu gerechnet wird höchstens alle 2 s.</p>
       <p class="en">Each device sends its readings as a short line of text, the handheld every second, the wireless sensor every 5 s, for example <code>{"t":14.2,"p":987.4,"wa":3.1,"at":21.4}</code> (air, pressure, wind, ammo). The app shows them and uses them in the calculation according to your ticks. It recalculates at most every 2 s.</p></div>
     <div class="card"><h3><span class="de">3 · LoRa-Funk über die Strecke</span><span class="en">3 · LoRa radio down the range</span></h3>
       <p class="de">Bluetooth reicht keine 1300 m. Die Stationen an der Bahn funken deshalb mit <b>LoRa auf 868 MHz</b> (in der EU anmeldefrei) alle 2 s ein 16-Byte-Paket an die Brücke am Schützen. Die Brücke sammelt bis zu 6 Windzonen und 8 Treffermelder und gibt alles in einer Meldung per Bluetooth ans Handy weiter. Fehlende Pakete zeigt die App als Paketverlust in Prozent.</p>
@@ -229,7 +231,7 @@
       <p class="de">Die App schickt die fertige Feuerleitlösung (Höhe, Seite, Klicks, Drehrichtung) zurück ans Handgerät. So steht sie auch auf dessen rundem Display, wenn das Handy in der Tasche bleibt.</p>
       <p class="en">The app sends the finished firing solution (elevation, windage, clicks, turret direction) back to the handheld, so it also shows on its round display while the phone stays in your pocket.</p></div>
   </div>
-  <p class="note de"><b>Munitionsfühler:</b> entweder <b>am Kabel</b> ins Handgerät gesteckt (die Temperatur geht dann mit den Handgerät-Daten ins Handy) oder als <b>Funkfühler</b> mit eigenem Akku, der sich selbst per Bluetooth mit dem Handy verbindet (Schuss → Korrekturen → „Fühler verbinden“).</p>
+  <p class="note de"><b>Munitionssensor:</b> entweder <b>am Kabel</b> ins Handgerät gesteckt (die Temperatur geht dann mit den Handgerät-Daten ins Handy) oder als <b>Funksensor</b> mit eigenem Akku, der sich selbst per Bluetooth mit dem Handy verbindet (Schuss → Korrekturen → „Fühler verbinden“).</p>
   <p class="note en"><b>Ammo sensor:</b> either <b>wired</b> into the handheld (the temperature then travels with the handheld's data) or as a <b>wireless sensor</b> with its own battery that connects to the phone by Bluetooth itself (Shot → Corrections → “Connect sensor”).</p>
 </div></section>
 
@@ -244,9 +246,9 @@
     <figure class="card" style="margin:0"><img src="bilder/zubehoer.webp" width="900" height="932" alt="" style="width:100%"><figcaption><span class="de">Zubehör: Patronenbox, Ablage, Ladehilfe</span><span class="en">Accessories: ammo box, tray, loading aid</span></figcaption></figure>
   </div>
 
-  <p class="lead de" id="weitere-geraete" style="margin-top:22px">Außerdem in der Anleitung: <b>Schussmelder</b> am Gewehr (wer hat getroffen, Verkantung), <b>Chronograph</b> mit zwei Lichtschranken für die V0, <b>Funkfühler</b> für die Patronenbox und Druckteile für die Schießbank (höhenverstellbare Auflagen für Hinter- und Vorderschaft, Zweibein-Füße, Libelle für die Schiene).</p>
+  <p class="lead de" id="weitere-geraete" style="margin-top:22px">Außerdem in der Anleitung: <b>Schussmelder</b> am Gewehr (wer hat getroffen, Verkantung), <b>Chronograph</b> mit zwei Lichtschranken für die V0, <b>Funksensor</b> für die Patronenbox und Druckteile für die Schießbank (höhenverstellbare Auflagen für Hinter- und Vorderschaft, Zweibein-Füße, Libelle für die Schiene).</p>
   <p class="lead en" style="margin-top:22px">Also in the guide: <b>shot sensor</b> on the rifle (who hit, cant), <b>chronograph</b> with two light gates for the muzzle velocity, <b>wireless sensor</b> for the ammo box and printed parts for the bench (height-adjustable front and rear rests, bipod feet, rail level).</p>
-  <h3 class="cond" style="margin-top:34px;font-size:22px"><span class="de">Bausätze</span><span class="en">Kits</span></h3>
+  <h3 class="cond" id="shop" style="margin-top:34px;font-size:22px;scroll-margin-top:70px"><span class="de">Shop · Bausätze und fertige Geräte</span><span class="en">Shop · kits and ready-made devices</span></h3>
   <table class="kits">
     <thead><tr><th><span class="de">Set</span><span class="en">Kit</span></th><th><span class="de">Inhalt</span><span class="en">Contents</span></th></tr></thead>
     <tbody>
@@ -255,8 +257,8 @@
       <tr><td><b><span class="de">Set „Komplett“</span><span class="en">“Complete” kit</span></b></td><td><span class="de">Handgerät, Brücke und zwei Stationen</span><span class="en">Handheld, bridge and two stations</span></td></tr>
     </tbody>
   </table>
-  <p class="note de">Bausätze sind in Vorbereitung. Preise und Bestellung folgen. Interesse? Schreib eine E-Mail an die Adresse im <a href="impressum.html">Impressum</a>.</p>
-  <p class="note en">Kits are in preparation. Prices and ordering will follow. Interested? Send an email to the address in the <a href="impressum.html">legal notice</a>.</p>
+  <p class="note de">Der Shop ist im Aufbau: Bausätze, fertig gedruckte Gehäuse und programmierte Controller (die nötige Firmware ist dann schon aufgespielt). Preise und Bestellung folgen. Interesse? Schreib eine E-Mail an die Adresse im <a href="impressum.html">Impressum</a>.</p>
+  <p class="note en">The shop is being set up: kits, printed housings and programmed controllers (with the firmware already installed). Prices and ordering will follow. Interested? Send an email to the address in the <a href="impressum.html">legal notice</a>.</p>
 </div></section>
 
 <section id="hinweis"><div class="wrap">
@@ -268,13 +270,15 @@
 <footer><div class="wrap">
   <span>© 2026 Flugbahn</span>
   <nav aria-label="Rechtliches und Hilfe / Legal and help"><a class="de" href="app/handbuch.html">Handbuch</a><a class="en" href="app/handbook.html">Manual</a><a class="de" href="app/datenschutz.html">Datenschutz</a><a class="en" href="app/privacy.html">Privacy</a><a href="impressum.html"><span class="de">Impressum</span><span class="en">Legal notice</span></a></nav>
+  <p class="fnote de" style="flex-basis:100%;margin:6px 0 0;font-size:12px;opacity:.8">Die Ballistik ist eine eigene Umsetzung bekannter physikalischer Verfahren (Punktmasse-Modell, G1/G7-Tabellen des US Army Ballistic Research Laboratory, Miller, Litz); kein fremder Ballistik-Code. Open-Source-Bestandteile und Lizenzen: <a href="app/LIZENZEN.txt">Lizenztexte</a>. Hersteller- und Produktnamen sind Marken ihrer Inhaber.</p>
+  <p class="fnote en" style="flex-basis:100%;margin:6px 0 0;font-size:12px;opacity:.8">The ballistics engine is an original implementation of well-known physical methods (point-mass model, US Army Ballistic Research Laboratory G1/G7 tables, Miller, Litz); no third-party ballistics code. Open-source parts and licenses: <a href="app/LIZENZEN.txt">license texts</a>. Manufacturer and product names are trademarks of their owners.</p>
 </div></footer>
 <script>
 (function () {
   var h = document.documentElement, b = document.getElementById("lang"), l;
   try { l = localStorage.getItem("flugbahn.site_lang"); } catch (e) {}
   if (!l) l = /^de\b/i.test(navigator.language || "de") ? "de" : "en";
-  function set(x) { l = x; h.dataset.l = x; h.lang = x; b.textContent = x === "de" ? "EN" : "DE"; try { localStorage.setItem("flugbahn.site_lang", x); } catch (e) {} }
+  function set(x) { l = x; h.dataset.l = x; h.lang = x; b.innerHTML = x === "de" ? '<span class="on">DE</span> | EN' : 'DE | <span class="on">EN</span>'; b.setAttribute("aria-label", x === "de" ? "Sprache: Deutsch – auf Englisch umschalten" : "Language: English – switch to German"); try { localStorage.setItem("flugbahn.site_lang", x); } catch (e) {} }
   set(l);
   b.addEventListener("click", function () { set(l === "de" ? "en" : "de"); });
   document.querySelectorAll('[aria-disabled="true"]').forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); }); });
